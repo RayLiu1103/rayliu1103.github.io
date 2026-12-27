@@ -11,6 +11,9 @@
 
 
 # 📚 Services
+- Reviewer: AAAI 2027 Workshop on AI for Time Series Analysis (AI4TS 2027)
+- Session Chair: IEEE BigData 2026 High School Symposium
+- Reviewer: IEEE BigData 2026 High School Symposium
 - Outreach Volunteer: IEEE International Conference on Big Data (IEEE BigData 2026)
 - Reviewer: AAAI 2026 Workshop on AI for Urban Planning (AI4UP 2026)
 - Reviewer: The 1st International Workshop on Geospatial Foundation Agents, held in conjunction with ACM SIGSPATIAL 2025 (GeoGenAgent'25)
